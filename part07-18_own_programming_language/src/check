@@ -1,0 +1,6 @@
+string="IF C == A JUMP error"
+a=string.split(" ")
+print(a)
+b=string.find("JUMP")
+print(b)
+x=>=

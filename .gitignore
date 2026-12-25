@@ -1,0 +1,18 @@
+# Bỏ qua mọi thứ mặc định
+*
+
+# Cho phép chính file .gitignore và cấu trúc thư mục dẫn tới src
+!.gitignore
+!*/
+!part*/
+!part*/src/
+!part*/src/**
+
+# Vẫn loại trừ cache & file biên dịch bên trong src
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+Thumbs.db
+# Bỏ qua mọi file hien.py ở mọi cấp thư mục
+hien*.py

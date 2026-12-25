@@ -1,0 +1,9 @@
+auto:car/nauto:car
+auto:car
+auto:car
+auto:car
+hien:swim
+hin:nam
+auto:car
+auto:car
+ten:hien
